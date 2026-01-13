@@ -1,0 +1,7 @@
+{
+  "name": "Tarikul Islam | Premium Colorist Portfolio",
+  "description": "A high-end personal portfolio for professional colorist Tarikul Islam, featuring an AI-powered image grading tool.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
